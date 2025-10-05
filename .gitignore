@@ -1,0 +1,59 @@
+# =========================
+# Rust / Cargo
+# =========================
+/target/
+**/*.rs.bk
+Cargo.lock
+
+# =========================
+# Node.js / Frontend
+# =========================
+node_modules/
+dist/
+build/
+.cache/
+.vite/
+.next/
+.nuxt/
+out/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================
+# Tauri specific
+# =========================
+/src-tauri/target/
+/src-tauri/tauri.conf.json.backup
+/src-tauri/bundle/
+/src-tauri/gen/
+/src-tauri/.cargo/
+
+# =========================
+# Environment files
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# OS / Editor / IDE files
+# =========================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+*.iml
+
+# =========================
+# Other common ignores
+# =========================
+*.tmp
+*.bak
+*.orig
+*.old
+*.log
